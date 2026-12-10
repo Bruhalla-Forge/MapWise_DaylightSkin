@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Media/logo.png" alt="MapWise Daylight Skin logo: a folded map with a compass in front of a setting sun over hills" width="128">
+</p>
+
 # MapWise Daylight Skin (DaylightUI Plugin)
 
 A World of Warcraft addon for **WoW: Forever** (client 1.60.1, Interface 16001). It gives the **MapWise** world map window [Daylight UI](https://daylightui.com)'s look, and moves MapWise's settings into a section of Daylight UI's options window. MapWise keeps working exactly as before.
