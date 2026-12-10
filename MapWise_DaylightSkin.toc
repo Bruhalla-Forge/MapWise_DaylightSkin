@@ -1,0 +1,18 @@
+## Interface: 16001
+## Title: MapWise Daylight Skin (DaylightUI Plugin)
+## Notes: Dresses MapWise's map window in DaylightUI's look, with MapWise's settings in DaylightUI's options.
+## IconTexture: Interface\AddOns\MapWise_DaylightSkin\Media\logo.png
+## Author: ExGadris
+## Version: 0.5.1
+## Dependencies: DaylightUI, MapWise
+## OptionalDeps: DaylightUI_Skins
+## Category: DaylightUI Plugins
+## Group: MapWise_DaylightSkin
+
+Core.lua
+Controls.lua
+Text.lua
+Shell.lua
+Fixes.lua
+Plugin.lua
+Skin.lua
