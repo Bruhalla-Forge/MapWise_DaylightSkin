@@ -1,0 +1,3 @@
+# Keep text files LF on every machine, as they were written.
+* text=auto eol=lf
+*.png binary
